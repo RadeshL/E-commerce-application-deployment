@@ -99,7 +99,7 @@
                 </executions>
             </plugin>
         </plugins>
-        <finalname>shoppingcart</finalname>
+        <finalName>shoppingcart</finalName>
     </build>
 
 </project>
