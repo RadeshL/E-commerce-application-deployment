@@ -3,7 +3,7 @@ import { computed, onMounted, ref } from 'vue'
 import { AlertCircle, ArrowLeft, LoaderCircle, Minus, Plus, ShoppingCart, Trash2 } from '@lucide/vue'
 import { RouterLink } from 'vue-router'
 
-const API_BASE = import.meta.env.VITE_API_BASE_URL || 'http://localhost:8081/api'
+const API_BASE = import.meta.env.VITE_API_BASE_URL || '/api'
 const items = ref([])
 const products = ref([])
 const loading = ref(true)

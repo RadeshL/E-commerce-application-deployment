@@ -2,7 +2,7 @@
 import { computed, onMounted, ref } from 'vue'
 import { AlertCircle, ArrowUpRight, LoaderCircle, Plus, Search, Trash2 } from '@lucide/vue'
 
-const API_BASE = import.meta.env.VITE_API_BASE_URL || 'http://localhost:8081/api'
+const API_BASE = import.meta.env.VITE_API_BASE_URL || '/api'
 const products = ref([])
 const loading = ref(true)
 const error = ref('')

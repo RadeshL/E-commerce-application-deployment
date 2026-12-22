@@ -16,6 +16,8 @@ FROM nginx:alpine
 
 COPY --from=build /frontend/dist /usr/share/nginx/html
 
+COPY --from=build /frontend/default.conf /etc/nginx/conf.d/default.conf
+
 EXPOSE 80
 
 

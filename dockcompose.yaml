@@ -11,8 +11,6 @@ services:
       context: ./backend
       dockerfile: Dockerfile
     image: shopcartspring
-    ports:
-      - "8081:8080"
     environment:
       SPRING_MONGODB_URI: "mongodb://root:example@mongodb:27017/shopdb?authSource=admin"
   mongodb:

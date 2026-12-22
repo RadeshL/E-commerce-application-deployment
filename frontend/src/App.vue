@@ -3,7 +3,7 @@ import { computed, onMounted, ref } from 'vue'
 import { RouterLink, RouterView, useRoute } from 'vue-router'
 import { ShoppingBag, ShoppingCart } from '@lucide/vue'
 
-const API_BASE = import.meta.env.VITE_API_BASE_URL || 'http://localhost:8081/api'
+const API_BASE = import.meta.env.VITE_API_BASE_URL || '/api'
 const route = useRoute()
 const cartCount = ref(0)
 const activePage = computed(() => route.path === '/cart' ? 'cart' : 'products')
