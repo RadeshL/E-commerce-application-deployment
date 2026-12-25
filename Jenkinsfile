@@ -13,7 +13,7 @@ pipeline {
             steps{
                 dir('backend'){
                     sh 'chmod +x mvnw'
-                    sh '.\mvnw test'
+                    sh './mvnw test'
                 }
             }
         }
