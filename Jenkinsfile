@@ -1,7 +1,10 @@
 pipeline {
-    agent any
+    agent none
     stages{
         stage('frontend-test'){
+            agent{
+                docker { image 'node' }
+            }
             steps{
                 dir('frontend'){
                     sh 'npm ci'
@@ -10,6 +13,9 @@ pipeline {
             }
         }
         stage('backend-test'){
+            agent{
+                docker { image 'maven:3.9-eclipse-temurin-17' }
+            }
             steps{
                 dir('backend'){
                     sh 'chmod +x mvnw'
@@ -18,10 +24,10 @@ pipeline {
             }
         }
         stage('deploy'){
+            agent any
             steps{
                 sh 'docker compose -f dockcompose.yaml up -d --build'
             }
         }
-        //run integration tests
     }
 }
