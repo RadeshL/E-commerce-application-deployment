@@ -7,7 +7,7 @@ pipeline {
             }
             steps{
                 dir('frontend'){
-                    sh 'npm ci'
+                    sh 'npm ci --cache /tmp/npm-cache'
                     sh 'npm test'
                 }
             }
