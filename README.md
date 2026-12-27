@@ -2,21 +2,21 @@
 
 This repository contains a small Vue/Spring Boot/MongoDB shopping-cart application and its Docker Compose and Jenkins configuration. This README focuses on how the application is built, tested, and run.
 
-## Repository map
+## Repository Map
 
-| Path | Purpose |
-| --- | --- |
-| [Jenkinsfile](./Jenkinsfile) | Declarative pipeline for frontend tests, backend tests, and Compose deployment |
-| [dockcompose.yaml](./dockcompose.yaml) | Application services, ports, MongoDB credentials, and persistent database volume |
-| [frontend/Dockerfile](./frontend/Dockerfile) | Builds the Vue app and packages the static output in Nginx |
-| [frontend/default.conf](./frontend/default.conf) | Serves the frontend and proxies `/api/` requests to Spring |
-| [frontend/package.json](./frontend/package.json) | Frontend scripts and dependencies, including Vitest |
-| [frontend/src/views/ProductsView.spec.js](./frontend/src/views/ProductsView.spec.js) | Product-view tests |
-| [frontend/src/views/CartView.spec.js](./frontend/src/views/CartView.spec.js) | Cart-view tests |
-| [backend/Dockerfile](./backend/Dockerfile) | Builds and runs the Spring Boot application |
-| [backend/pom.xml](./backend/pom.xml) | Java version, Spring dependencies, and Maven build configuration |
-| [backend/src/main/resources/application.properties](./backend/src/main/resources/application.properties) | Spring application and MongoDB configuration |
-| [backend/src/test/java/com/example/backend/controller/CartprodcontrollerTest.java](./backend/src/test/java/com/example/backend/controller/CartprodcontrollerTest.java) | MVC tests for the product and cart API |
+| File | Purpose |
+|---|---|
+| [Jenkinsfile](./Jenkinsfile) | CI/CD pipeline |
+| [dockcompose.yaml](./dockcompose.yaml) | Services and persistent storage |
+| [frontend/Dockerfile](./frontend/Dockerfile) | Vue build + Nginx |
+| [frontend/default.conf](./frontend/default.conf) | Nginx config and API proxy |
+| [frontend/package.json](./frontend/package.json) | Dependencies and scripts |
+| [ProductsView.spec.js](./frontend/src/views/ProductsView.spec.js) | Product tests |
+| [CartView.spec.js](./frontend/src/views/CartView.spec.js) | Cart tests |
+| [backend/Dockerfile](./backend/Dockerfile) | Spring Boot build + runtime |
+| [pom.xml](./backend/pom.xml) | Maven configuration |
+| [application.properties](./backend/src/main/resources/application.properties) | Spring and MongoDB config |
+| [CartprodcontrollerTest.java](./backend/src/test/java/com/example/backend/controller/CartprodcontrollerTest.java) | API controller tests |
 
 ## Runtime architecture
 
