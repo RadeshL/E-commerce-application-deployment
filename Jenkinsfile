@@ -17,9 +17,18 @@ pipeline {
                 docker { image 'maven:3.9-eclipse-temurin-17' }
             }
             steps{
+                withEnv([
+                    'HOME=/tmp',
+                    'MAVEN_USER_HOME=/tmp/.m2'
+                ]) {
+                sh 'mkdir -p "$HOME" "$MAVEN_USER_HOME"'
+                sh 'echo $HOME'
+                sh 'echo $MAVEN_USER_HOME'
+                sh 'id'
                 dir('backend'){
                     sh 'chmod +x mvnw'
                     sh './mvnw -Dmaven.repo.local=/tmp/maven-repository test'
+                }
                 }
             }
         }
