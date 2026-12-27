@@ -143,7 +143,7 @@ onMounted(loadProducts)
     </aside>
 
     <div class="product-area">
-      <div class="product-toolbar"><span>All products</span><span>Sort: <strong>Featured</strong></span></div>
+      <div class="product-toolbar"><span>All products.</span><span>Sort: <strong>Featured</strong></span></div>
       <div v-if="error" class="notice notice-error"><AlertCircle :size="18" /><span>{{ error }}</span></div>
       <div v-if="loading" class="state-message"><LoaderCircle class="spin" :size="20" /> Loading products</div>
       <div v-else-if="filteredProducts.length" class="product-grid">
