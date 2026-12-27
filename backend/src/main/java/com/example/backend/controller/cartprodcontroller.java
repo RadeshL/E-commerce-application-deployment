@@ -8,7 +8,7 @@ import org.springframework.web.bind.annotation.*;
 
 import java.util.List;
 
-@CrossOrigin(origins = "http://localhost:8081")
+@CrossOrigin(origins = "http://16.4.24.51:8081")
 @RequestMapping("/api")
 @RestController
 public class cartprodcontroller {
