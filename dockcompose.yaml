@@ -27,4 +27,4 @@ services:
     environment:
       ME_CONFIG_MONGODB_URL: "mongodb://root:example@mongodb:27017/?authSource=admin"
 volumes:
-  mongodb_data
+  mongodb_data:
