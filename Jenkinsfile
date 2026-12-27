@@ -6,6 +6,10 @@ pipeline {
                 docker { image 'node' }
             }
             steps{
+                sh 'whoami'
+                sh 'echo $HOME'
+                sh 'id'
+                sh 'pwd'
                 dir('frontend'){
                     sh 'npm ci --cache /tmp/npm-cache'
                     sh 'npm test'
