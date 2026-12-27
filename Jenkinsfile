@@ -6,10 +6,6 @@ pipeline {
                 docker { image 'node' }
             }
             steps{
-                sh 'whoami'
-                sh 'echo $HOME'
-                sh 'id'
-                sh 'pwd'
                 dir('frontend'){
                     sh 'npm ci --cache /tmp/npm-cache'
                     sh 'npm test'
@@ -23,7 +19,7 @@ pipeline {
             steps{
                 dir('backend'){
                     sh 'chmod +x mvnw'
-                    sh './mvnw test -Dmaven.repo.local=/tmp/maven-repository test'
+                    sh './mvnw -Dmaven.repo.local=/tmp/maven-repository test'
                 }
             }
         }
